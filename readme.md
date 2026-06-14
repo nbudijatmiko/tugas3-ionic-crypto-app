@@ -10,15 +10,6 @@ Membuat aplikasi mobile menggunakan **Ionic Framework dengan Vue.js** yang menam
 https://api.coinlore.net/api/tickers/
 ```
 
-Data yang harus ditampilkan:
-
-* Rank
-* Name
-* Symbol
-* Price USD
-
----
-
 # Persiapan
 
 ## 1. Install Node.js
@@ -35,15 +26,6 @@ Cek versi:
 node -v
 npm -v
 ```
-
-Contoh output:
-
-```
-v22.x.x
-10.x.x
-```
-
----
 
 ## 2. Install Ionic CLI
 
@@ -76,21 +58,19 @@ Disarankan menginstall extension:
 
 ---
 
-## 4. Membuat Project Ionic Vue
+## 4. Clone project
 
-Jalankan:
-
-```bash
-ionic start crypto-app blank --type vue
-```
-
-Masuk ke folder project:
+melalui github
+https://github.com/nbudijatmiko/tugas3-ionic-crypto-app
 
 ```bash
-cd crypto-app
+git clone https://github.com/nbudijatmiko/tugas3-ionic-crypto-app
 ```
+
+atau download zip
 
 ---
+
 
 ## 5. Menjalankan Project
 
