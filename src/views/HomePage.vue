@@ -92,6 +92,7 @@
 
 <script>
 import axios from "axios";
+import api from "@/services/api.js";
 
 import {
   IonPage,
@@ -166,8 +167,8 @@ export default {
       try {
         const start = (this.page - 1) * this.limit;
 
-        const response = await axios.get(
-          `https://api.coinlore.net/api/tickers/?start=${start}&limit=${this.limit}`,
+        const response = await api(
+          `tickers/?start=${start}&limit=${this.limit}`,
         );
 
         this.coins = response.data.data;
