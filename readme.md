@@ -75,6 +75,10 @@ atau download zip
 ## 5. Menjalankan Project
 
 ```bash
+npm install
+```
+
+```bash
 ionic serve
 ```
 
